@@ -1,0 +1,42 @@
+.env
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+.vscode/
+
+Chroma_db/
+
+# Local source datasets and generated retrieval/evaluation artifacts.
+# Keep evaluation code and metric summaries under evaluation/ trackable.
+data1/
+data/
+
+# Common dataset exports/downloads if added elsewhere in the project.
+datasets/
+*.jsonl
+*.tsv
+*.csv
+*.parquet
+*.arrow
+*.feather
+*.zip
+*.tar
+*.gz
+*.pdf
+*.docx
+*.xlsx
+
+# Persistent local vector indexes.
+Chroma_db_scifact/
+
+# Generated evaluation outputs and local conversation data.
+evaluation/*metrics.json
+evaluation/*.svg
+memory/*.json
+Chroma_db/
+
+Chroma_db_scifact/
